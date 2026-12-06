@@ -17,7 +17,7 @@ npm run build      # gera dist/
 ## Publicar (GitHub Pages)
 1. Settings → Pages → Source: **GitHub Actions**.
 2. Domínio próprio (ex.: `velvet.efcsys.com`): configure o CNAME no DNS da Hostinger apontando para `epilifcire-debug.github.io` e mantenha `VITE_BASE=/`.
-   Sem domínio: crie a variável do repositório `VITE_BASE=/compediumpersona3reload/` (Settings → Secrets and variables → Actions → Variables).
+   Sem domínio: nada a fazer, o workflow usa `/nome-do-repo/` sozinho. Com domínio próprio, crie a variável do repositório `VITE_BASE=/`.
 3. Cada push na `main` testa, gera e publica.
 
 ## Atualizar os dados
