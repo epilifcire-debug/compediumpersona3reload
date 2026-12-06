@@ -1,6 +1,6 @@
 {
   "name": "velvet-compendium",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Velvet Compendium — compêndio de Personas de Persona 3 Reload (PWA)",
   "scripts": {
     "dev": "vite",

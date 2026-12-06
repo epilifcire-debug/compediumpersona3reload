@@ -30,7 +30,7 @@ export default defineConfig(({ mode }) => {
       VitePWA({
         registerType: "prompt",
         injectRegister: false,
-        includeAssets: ["icon.svg", "apple-touch-icon.png", "offline.html"],
+        includeAssets: ["favicon-64.png", "apple-touch-icon.png", "offline.html", "splash.webp", "logo-96.png"],
         manifest: {
           id: base,
           name: "Velvet Compendium — Persona 3 Reload",
@@ -41,7 +41,7 @@ export default defineConfig(({ mode }) => {
           scope: base,
           display: "standalone",
           orientation: "portrait",
-          background_color: "#081430",
+          background_color: "#03060f",
           theme_color: "#081430",
           categories: ["games", "reference"],
           icons: [
@@ -51,7 +51,7 @@ export default defineConfig(({ mode }) => {
           ],
         },
         workbox: {
-          globPatterns: ["**/*.{js,css,html,svg,png,woff2}"],
+          globPatterns: ["**/*.{js,css,html,svg,png,webp,woff2}"],
           globIgnores: ["version.json"],
           navigateFallback: `${base}index.html`,
           cleanupOutdatedCaches: true,

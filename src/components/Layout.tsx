@@ -13,11 +13,7 @@ const NAV = [
 export function Logo() {
   return (
     <span className="logo">
-      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden>
-        <rect x="7" y="3" width="18" height="26" rx="2" fill="none" stroke="currentColor" strokeWidth="2" />
-        <rect x="10" y="6" width="12" height="20" rx="1" fill="none" stroke="currentColor" strokeWidth="1" opacity=".5" />
-        <path d="M16 10v12M11 16h10" stroke="var(--cyan)" strokeWidth="2" strokeLinecap="round" />
-      </svg>
+      <img src={`${import.meta.env.BASE_URL}logo-96.png`} width="32" height="32" alt="" className="logo__img" />
       <span className="logo__text">
         Velvet <em>Compendium</em>
       </span>

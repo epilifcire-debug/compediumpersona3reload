@@ -5,7 +5,6 @@
 - Cliente: Eric (uso pessoal / público)
 - Stack: Vite + React 18 + TypeScript, vite-plugin-pwa; sem backend
 - Papéis: nenhum (sem login) — sem Administrador Master
-- Repositório: epilifcire-debug/compediumpersona3reload
 - Domínio: a definir (sugestão: velvet.efcsys.com no GitHub Pages)
 - Status: v2.0.0 — refeito fora da Lovable
 

@@ -51,8 +51,9 @@ button, input, select { font: inherit; color: inherit; }
 }
 .topbar__game { color: var(--muted); font-size: 13px; margin-left: auto; }
 .topbar .btn { margin-left: 4px; }
-.logo { display: inline-flex; align-items: center; gap: 8px; color: var(--text); }
-.logo__text { font: 600 22px/1 var(--f-display); letter-spacing: .01em; }
+.logo { display: inline-flex; align-items: center; gap: 10px; color: var(--text); }
+.logo__img { border-radius: 8px; flex: none; }
+.logo__text { font: 600 21px/1 var(--f-display); letter-spacing: .01em; white-space: nowrap; }
 .logo__text em { font-style: italic; color: var(--cyan); }
 .sidenav { display: none; }
 .main { padding: 16px 16px calc(88px + var(--safe-b)); }
